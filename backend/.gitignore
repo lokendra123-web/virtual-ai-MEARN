@@ -1,0 +1,16 @@
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+.venv/
+
+# Build files
+dist/
+build/
+.next/
+
+# Other
+.DS_Store
